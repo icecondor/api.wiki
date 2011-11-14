@@ -7,6 +7,14 @@
       "position" : {
         "latitude" : 45.5,
         "longitude" : -122.5,
+      },
+      "client" : {
+        "name" : "icecondor",
+        "version" : "20111010",
+        "platform" : {
+          "name" : "android",
+          "version" : "2.3"
+        }
       }
     }
 
