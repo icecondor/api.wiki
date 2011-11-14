@@ -24,12 +24,17 @@ Send a filter message to begin a stream of noun messages (such as location)
 
 ## filter
     { "type": "filter",
-      "stack": [ {"type":"user", "username": "donpdonp"},
-                 {"type":"boundingbox", "geometry" : 
-                          {"type": "Polygon",  "coordinates": []} },
+      "stack": [ <filter elements>
                ]
       ]
     }
+
+## filter elements
+### Filter on username
+    {"type":"user", "username": "donpdonp"}
+### filter on bounding box
+    {"type":"boundingbox", "geometry" : 
+                          {"type": "Polygon",  "coordinates": []} }
 
 # Admin
 ## stats
