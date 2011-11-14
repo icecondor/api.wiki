@@ -19,6 +19,9 @@
     }
 
 # Filtering
+
+Send a filter message to begin a stream of noun messages (such as location)
+
 ## user
     { "type": "user",
       "username": "donpdonp"
@@ -28,3 +31,8 @@
     { "type" : "boundingbox",
       "box" : <geojson>,
     }
+
+# Admin
+## stats
+  { "type": "status",
+  }
