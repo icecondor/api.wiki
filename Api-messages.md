@@ -1,5 +1,5 @@
 ## location
-{ "type": "location",
-  ""
-}
 
+    { "type": "location",
+      ""
+    }
