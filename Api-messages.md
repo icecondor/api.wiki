@@ -20,12 +20,12 @@ A location message can come from the client to record a new position. It can als
       }
     }
 
-# Filtering
+# Streaming
 
 The client sends a filter message to begin a stream of noun messages from the server (such as location).
 
-## filter
-    { "type": "filter",
+## stream
+    { "type": "stream",
       "noun": "location"
       "stack": [ <filter elements> ]
     }
