@@ -33,5 +33,5 @@ Send a filter message to begin a stream of noun messages (such as location)
 
 # Admin
 ## stats
-  { "type": "status",
-  }
+    { "type": "status",
+    }
