@@ -1,6 +1,8 @@
 # Reporting
 ## location
 
+A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
+
     { "type": "location",
       "date": "2010-04-30T16:50:00Z",
       "uuid": "550e8400-e29b-41d4-a716-446655440000",
@@ -20,18 +22,19 @@
 
 # Filtering
 
-Send a filter message to begin a stream of noun messages (such as location)
+The client sends a filter message to begin a stream of noun messages from the server (such as location).
 
 ## filter
     { "type": "filter",
+      "noun": "location"
       "stack": [ <filter elements> ]
     }
 
 ## Filter elements
 ### Filter on username
-    {"type":"user", "username": "donpdonp"}
+      { "type":"user", "username": "donpdonp"}
 ### Filter on bounding box
-    {"type":"boundingbox", "geometry" : 
+      { "type":"boundingbox", "geometry" : 
                           {"type": "Polygon",  "coordinates": []} }
 
 # Admin
