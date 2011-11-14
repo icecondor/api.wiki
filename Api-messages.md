@@ -20,6 +20,11 @@
 
 # Filtering
 ## user
-  { type: "user",
-    username: "donpdonp"
-  }
+    { "type": "user",
+      "username": "donpdonp"
+    }
+
+## bounding box
+    { "type" : "boundingbox",
+      "box" : <geojson>,
+    }
