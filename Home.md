@@ -1,1 +1,3 @@
-Welcome to the api wiki!
+[[System Nouns]]
+
+[[API Messages]]
