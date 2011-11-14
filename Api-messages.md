@@ -22,14 +22,13 @@
 
 Send a filter message to begin a stream of noun messages (such as location)
 
-## user
-    { "type": "user",
-      "username": "donpdonp"
-    }
-
-## bounding box
-    { "type" : "boundingbox",
-      "box" : <geojson>,
+## filter
+    { "type": "filter",
+      "stack": [ {"type":"user", "username": "donpdonp"},
+                 {"type":"boundingbox", "geometry" : 
+                          {"type": "Polygon",  "coordinates": []} },
+               ]
+      ]
     }
 
 # Admin
