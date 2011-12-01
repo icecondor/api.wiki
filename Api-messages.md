@@ -41,3 +41,6 @@ The client sends a filter message to begin a stream of [[System Nouns]] from the
 ## stats
     { "type": "status",
     }
+
+# Authentication
+  Add a key/value pair of "oauth_token" and the token, to authorise the message as being from a particular user. 
