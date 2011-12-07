@@ -1,6 +1,9 @@
-
 ## User
+  has_many devices
+## Device
+  has_one user
 ## Location
+  has_one device
 ## Fence
 ## Group
-## Device
+  has_many devices
