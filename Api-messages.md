@@ -1,4 +1,8 @@
-# Reporting
+## Endpoint
+wss://api.icecondor.com (v1)
+
+wss://api.icecondor.com/v2
+
 ## location
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
