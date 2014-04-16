@@ -50,11 +50,12 @@ A location message can come from the client to record a new position. It can als
       "client" : {
         "name" : "icecondor",
         "version" : "20111010",
-      }
+      },
       "platform" : {
         "name" : "android",
         "version" : "2.3"
-      }
+      },
+      "public_key": { "key": "abc123" }
     }
 
 
