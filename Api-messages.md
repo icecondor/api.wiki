@@ -7,7 +7,8 @@ wss://api.icecondor.com/v2
 ## v1
   Add a key/value pair of "oauth_token" and the token, to authorise the message as being from a particular user. 
 ## v2
-  client-generated pub/priv key. JSON Web Signature
+  * authentication: client-generated pub/priv key. register pub key with email/password/device_id 
+  * authorization: JSON Web Signature
 
 ## location
 
