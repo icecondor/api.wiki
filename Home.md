@@ -1,11 +1,10 @@
 ## API
 The [[api]] allows clients to communicate with the server.
+Tell the system what messages are interesting by sending in JSON.
 
-## Commands
-Look for a hello message. By default, the stream is quiet. 
-Tell the system what messages are interesting by sending [[API Messages]] in JSON.
+## Nouns
 
-[[System Nouns]]
+System [[Nouns]] describe concepts in the system such as a user, a device, and a location.
 
 ## Storage
   * couchdb -> rethinkdb
