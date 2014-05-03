@@ -16,9 +16,9 @@ expect
 {"type":"auth","status":"OK","user":{ ... } }
 ```
 
-## location
+## Location Report
 
-A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
+A location message comes from the client to record a new position and from the server to report a historical position.
 
 ```json
     { "type": "location",
@@ -39,7 +39,7 @@ A location message can come from the client to record a new position. It can als
     }
 ```
 
-## Get updates about a user's location
+## Follow a user
 send
 ```json
 {"type":"follow","username":"iss"}
