@@ -2,6 +2,8 @@
 * tcp://api.icecondor.com:2020
 * ws://api.icecondor.com 
 
+# Commands
+
 ## Authentication
   Add a key/value pair of "oauth_token" and the token, to authorise the message as being from a particular user. 
 ```json
@@ -29,7 +31,13 @@ A location message can come from the client to record a new position. It can als
       }
     }
 
-# Streaming
+## Get updates about a user's location
+```json
+{"type":"follow","username":"iss"}
+```
+
+
+# Streaming Results
 
 The client sends a filter message to begin a stream of [[System Nouns]] from the server (such as location).
 
@@ -38,13 +46,6 @@ The client sends a filter message to begin a stream of [[System Nouns]] from the
       "noun": "location"
       "stack": [ <filter elements> ]
     }
-
-## Filter elements
-### Filter on username
-      { "type":"user", "username": "donpdonp"}
-### Filter on bounding box
-      { "type":"boundingbox", "geometry" : 
-                          {"type": "Polygon",  "coordinates": []} }
 
 # Admin
 ## stats
