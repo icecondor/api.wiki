@@ -1,8 +1,5 @@
-## Telnet api
-telnet api.icecondor.com 2020 
-
-## Websocket api
-wscat wss://api.icecondor.com
+## API
+The [[api]] allows clients to communicate with the server.
 
 ## Commands
 Look for a hello message. By default, the stream is quiet. 
