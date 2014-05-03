@@ -2,13 +2,15 @@
 * wss://icecondor.com/v2
 
 ## Request/Response
-JSON-RPC v2
+```
+--> {"jsonrpc": "2.0", "method": "subtract", "params": {"subtrahend": 23, "minuend": 42}, "id": 3}
+<-- {"jsonrpc": "2.0", "result": 19, "id": 3}
+```
 
 ## Authentication
-The api stream starts out as unauthenticated. There are a group of commands that do not need authentication.
+The api stream starts out as unauthenticated. Some commands do not need authentication.
 
-  * authentication: client-generated pub/priv key. register pub key with email/password/device_id 
-
+  * authentication: send email/password/device_id, get device_key
 
 
 ## location
