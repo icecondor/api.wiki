@@ -1,5 +1,5 @@
 ## Endpoint
-wss://api.icecondor.com (v1)
+ws://api.icecondor.com (v1)
 
 ## Authentication
   Add a key/value pair of "oauth_token" and the token, to authorise the message as being from a particular user. 
