@@ -6,8 +6,14 @@
 
 ## Authentication
   Add a key/value pair of "oauth_token" and the token, to authorise the message as being from a particular user. 
+
+send
 ```json
 {"type":"auth", "oauth_token":"iUfD1VNure4rucCOkmA"}
+```
+expect
+```json
+{"type":"auth","status":"OK","user":{ ... } }
 ```
 
 ## location
@@ -34,19 +40,21 @@ A location message can come from the client to record a new position. It can als
 ```
 
 ## Get updates about a user's location
+send
 ```json
 {"type":"follow","username":"iss"}
 ```
-
-## stream
+expect
 ```json
-    { "type": "stream",
-      "noun": "location"
-      "stack": [ <filter elements> ]
-    }
+{
+    "type": "follow",
+    "username": "iss",
+    "status": "OK",
+    "message": "following public profile"
+}
 ```
 
-# Admin
+# Admin messages
 ## stats
 ```json
 { "type": "status",
