@@ -1,10 +1,15 @@
-## Endpoint
-wss://api.icecondor.com/v2
+## Endpoints
+* wss://icecondor.com/v2
+
+## Request/Response
+JSON-RPC v2
 
 ## Authentication
-## v2
+The api stream starts out as unauthenticated. There are a group of commands that do not need authentication.
+
   * authentication: client-generated pub/priv key. register pub key with email/password/device_id 
-  * authorization: JSON Web Signature
+
+
 
 ## location
 
