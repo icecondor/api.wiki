@@ -7,7 +7,7 @@
   * Location
   * Battery
 
-2014-Summer
+**2014-Summer**
 [[API /v2|api v2]]
  * Authentication
  * Event reporting
