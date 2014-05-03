@@ -1,5 +1,5 @@
 ## API
 
-[[api v1 || API /v1]]
+[[api v1|API /v1]]
 
-[[api v2]]
+[[API /v2|api v2]]
