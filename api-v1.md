@@ -1,4 +1,4 @@
-## Endpoint
+## Endpoints
 * tcp://api.icecondor.com:2020
 * ws://api.icecondor.com 
 
@@ -14,6 +14,7 @@
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
 
+```json
     { "type": "location",
       "date": "2010-04-30T16:50:00Z",
       "uuid": "550e8400-e29b-41d4-a716-446655440000",
@@ -30,25 +31,24 @@ A location message can come from the client to record a new position. It can als
         }
       }
     }
+```
 
 ## Get updates about a user's location
 ```json
 {"type":"follow","username":"iss"}
 ```
 
-
-# Streaming Results
-
-The client sends a filter message to begin a stream of [[System Nouns]] from the server (such as location).
-
 ## stream
+```json
     { "type": "stream",
       "noun": "location"
       "stack": [ <filter elements> ]
     }
+```
 
 # Admin
 ## stats
-    { "type": "status",
-    }
-
+```json
+{ "type": "status",
+}
+```
