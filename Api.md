@@ -16,4 +16,6 @@
   * GPS avail/unavail
   * Cell data avail/unavail
   * Wifi scan
+ * Multiple device support
+
 
