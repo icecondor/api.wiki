@@ -7,6 +7,21 @@
 <-- {"jsonrpc": "2.0", "result": 19, "id": 3}
 ```
 
+```json
+{
+  "type": "",
+  "id": "<uuid>",
+  "payload": {
+    "action": "",
+    "device": {
+    },
+    "user": "<uid>"      
+  }
+}
+```
+
+
+
 ## Authentication
 The api stream starts out as unauthenticated. Some commands do not need authentication.
 
