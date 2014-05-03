@@ -1,1 +1,1 @@
-* Given two points, give a route that creates a collision
+* Given a route for object A and a starting point for object B, create a route that collides B into A
