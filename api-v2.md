@@ -74,18 +74,41 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 ## location
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
-
-    { "type": "location",
-      "date": "2010-04-30T16:50:00Z",
-      "uuid": "550e8400-e29b-41d4-a716-446655440000",
+---> send
+```json
+{
+  "type": "update",
+  "txid": "<uuid>",
+  "payload": {
+      "category": "location",
       "position" : {
         "latitude" : 45.5,
         "longitude" : -122.5,
       },
-      "device" : { id : "123abc" }
-    }
+      "provider": "gps"
+  }
+}
+```
+<--- receive
+```json
+{
+  "txid": "<uuid>",
+  "result": {
+    "ok": true
+  }
+}
+```
+```json
+{
+  "txid": "<uuid>",
+  "error": {
+     "code": "<code>",
+     "message": "<human readable message>"
+  }
+}
+```
 
-## Device register
+## Device details
     { type: "device"
       "client" : {
         "name" : "icecondor",
