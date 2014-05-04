@@ -78,14 +78,14 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 }
 ```
 
-## Type: update
+## Type: report
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
 ---> send
 ```json
 {
   "txid": "<uuid>",
-  "update": {
+  "report": {
       "category": "location",
       "position" : {
         "latitude" : 45.5,
@@ -114,19 +114,24 @@ A location message can come from the client to record a new position. It can als
 }
 ```
 
-## Device details
-    { type: "device"
-      "client" : {
-        "name" : "icecondor",
-        "version" : "20111010",
-      },
-      "platform" : {
-        "name" : "android",
-        "version" : "2.3"
-      },
-      "public_key": { "key": "abc123" }
-    }
-
+## Type: register
+```json
+{ "txid": "<txid>",
+  "register": {    
+    "client" : {
+      "name" : "icecondor",
+      "version" : "20111010",
+    },
+    "platform" : {
+      "name" : "android",
+      "version" : "2.3"
+    },
+    "hardware": {
+      "make": "LG",
+      "model": "ab-201"
+  }
+}
+```
 
 # Streaming Filter
 
