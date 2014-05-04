@@ -135,7 +135,8 @@ A location message can come from the client to record a new position. It can als
 ## Type: register
 ```json
 { "txid": "<txid>",
-  "register": {    
+  "register": {
+    "device_id": "<device_id>",
     "client" : {
       "name" : "icecondor",
       "version" : "20111010",
