@@ -4,19 +4,23 @@
 [[API /v1|api v1]]
  * Authentication (password to oauth key)
  * Event reporting
-  * Location
+  * GPS Location
+  * Cell/Wifi Location
+  * GPS Altitude/Speed/Direction
   * Battery
 
 **2014-Summer**
 [[API /v2|api v2]]
  * Authentication (password to simple session key)
  * RPC Format
+ * Multiple device support
  * Event reporting
-  * Location
+  * GPS Location
+  * Cell/Wifi Location
+  * GPS Altitude/Speed/Direction
   * Battery
   * GPS avail/unavail
   * Cell data avail/unavail
   * Wifi scan
- * Multiple device support
 
 
