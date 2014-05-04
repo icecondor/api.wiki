@@ -2,7 +2,7 @@
 ---> send
 ```json
 {
-  "txid": "<uuid>",
+  "txid": "<uuid>", (left out if no response is possible)
   "<type>": {
      <type-specific payload>
   }
