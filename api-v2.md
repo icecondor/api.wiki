@@ -14,7 +14,17 @@
 {
   "txid": "<uuid>",
   "result": {
-     <response to txid uuid>
+     <response to txid>
+  }
+}
+```
+<--- receive on error
+```json
+{
+  "txid": "<uuid>",
+  "error": {
+     "code": "<code>",
+     "message": "<human readable message>"
   }
 }
 ```
