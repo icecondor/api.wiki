@@ -25,7 +25,7 @@
 ## Hello
 Hello is the first message to be sent and received on the stream.
 
----> receive
+<--- receive
 ```json
 {
   "type": "hello",
