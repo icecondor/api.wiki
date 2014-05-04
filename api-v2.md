@@ -34,8 +34,9 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
   "type": "authenticate",
   "txid": "<uuid>",
   "payload": {
-    "email": "<email>"
-    "password_hash": "<sha1-password-hash>"
+    "email": "<email>",
+    "password_hash": "<sha1-password-hash>",
+    "device_id": "<device id>"
   }
 }
 ```
