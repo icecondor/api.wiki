@@ -15,9 +15,8 @@
  * RPC Format
  * Multiple device support
  * Event reporting
-  * GPS Location
+  * GPS Location/Altitude/Speed/Direction
   * Cell/Wifi Location
-  * GPS Altitude/Speed/Direction
   * Battery
   * GPS avail/unavail
   * Cell data avail/unavail
