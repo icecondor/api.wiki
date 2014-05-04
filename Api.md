@@ -22,5 +22,6 @@
   * Cell data avail/unavail
   * Wifi scan
   * Heartbeat
+  * config: tracking on/off
 
 
