@@ -23,6 +23,19 @@
 * wss://icecondor.com/v2
 
 ## Hello
+Hello is the first message to be sent and received on the stream.
+
+---> receive
+```json
+{
+  "type": "hello",
+  "txid": "<uuid>",
+  "payload": {
+    "server_name": "<server name>"
+  }
+}
+```
+
 ---> send
 ```json
 {
@@ -37,8 +50,6 @@
 
 ## Authentication
 The api stream starts out as unauthenticated. Some commands do not need authentication.
-
-  * authentication: send email/password/device_id, get device_key
 
 ---> send
 ```json
@@ -122,7 +133,7 @@ A location message can come from the client to record a new position. It can als
     }
 
 
-# Streaming
+# Streaming Filter
 
 The client sends a filter message to begin a stream of [[System Nouns]] from the server (such as location).
 
