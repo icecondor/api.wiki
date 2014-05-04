@@ -2,10 +2,6 @@
 * wss://icecondor.com/v2
 
 ## Request/Response
-```
---> {"jsonrpc": "2.0", "method": "subtract", "params": {"subtrahend": 23, "minuend": 42}, "id": 3}
-<-- {"jsonrpc": "2.0", "result": 19, "id": 3}
-```
 ---> send
 ```json
 {
@@ -35,10 +31,11 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 ---> send
 ```json
 {
-  "type": "<type>",
+  "type": "authenticate",
   "txid": "<uuid>",
   "payload": {
-     <type-specific payload>
+    "email": "<email>"
+    "password_hash": "<sha1-password-hash>"
   }
 }
 ```
@@ -47,7 +44,16 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 {
   "txid": "<uuid>",
   "result": {
-     <response to txid uuid>
+     "session_key": "<session key>"
+  }
+}
+```
+```json
+{
+  "txid": "<uuid>",
+  "error": {
+     "code": "<code>",
+     "message": "Unsuccessful login."
   }
 }
 ```
