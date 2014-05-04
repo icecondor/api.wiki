@@ -6,26 +6,51 @@
 --> {"jsonrpc": "2.0", "method": "subtract", "params": {"subtrahend": 23, "minuend": 42}, "id": 3}
 <-- {"jsonrpc": "2.0", "result": 19, "id": 3}
 ```
-
+---> send
 ```json
 {
-  "type": "",
-  "id": "<uuid>",
+  "type": "<type>",
+  "txid": "<uuid>",
   "payload": {
-    "action": "",
-    "device": {
-    },
-    "user": "<uid>"      
+     <type-specific payload>
   }
 }
 ```
 
-
+<--- receive
+```json
+{
+  "txid": "<uuid>",
+  "result": {
+     <response to txid uuid>
+  }
+}
+```
 
 ## Authentication
 The api stream starts out as unauthenticated. Some commands do not need authentication.
 
   * authentication: send email/password/device_id, get device_key
+
+---> send
+```json
+{
+  "type": "<type>",
+  "txid": "<uuid>",
+  "payload": {
+     <type-specific payload>
+  }
+}
+```
+<--- receive
+```json
+{
+  "txid": "<uuid>",
+  "result": {
+     <response to txid uuid>
+  }
+}
+```
 
 
 ## location
