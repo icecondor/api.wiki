@@ -1,6 +1,3 @@
-## Endpoints
-* wss://icecondor.com/v2
-
 ## Request/Response
 ---> send
 ```json
@@ -22,6 +19,21 @@
   }
 }
 ```
+## Endpoints
+* wss://icecondor.com/v2
+
+## Hello
+---> send
+```json
+{
+  "type": "hello",
+  "txid": "<uuid>",
+  "payload": {
+    "device_id": "<device id>",
+    "client_version: "<version id>"
+  }
+}
+```
 
 ## Authentication
 The api stream starts out as unauthenticated. Some commands do not need authentication.
@@ -36,7 +48,6 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
   "payload": {
     "email": "<email>",
     "password_hash": "<sha1-password-hash>",
-    "device_id": "<device id>"
   }
 }
 ```
