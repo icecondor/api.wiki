@@ -2,9 +2,8 @@
 ---> send
 ```json
 {
-  "type": "<type>",
   "txid": "<uuid>",
-  "payload": {
+  "<type>": {
      <type-specific payload>
   }
 }
