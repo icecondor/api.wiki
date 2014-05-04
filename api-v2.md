@@ -19,18 +19,18 @@
   }
 }
 ```
+
 ## Endpoints
 * wss://icecondor.com/v2
 
-## Hello
+## Type: hello
 Hello is the first message to be sent and received on the stream.
 
 <--- receive
 ```json
 {
-  "type": "hello",
   "txid": "<uuid>",
-  "payload": {
+  "<type>": {
     "server_name": "<server name>"
   }
 }
@@ -39,24 +39,22 @@ Hello is the first message to be sent and received on the stream.
 ---> send
 ```json
 {
-  "type": "hello",
   "txid": "<uuid>",
-  "payload": {
+  "hello": {
     "device_id": "<device id>",
     "client_version: "<version id>"
   }
 }
 ```
 
-## Authentication
+## Type: authenticate
 The api stream starts out as unauthenticated. Some commands do not need authentication.
 
 ---> send
 ```json
 {
-  "type": "authenticate",
   "txid": "<uuid>",
-  "payload": {
+  "authenticate": {
     "email": "<email>",
     "password_hash": "<sha1-password-hash>",
   }
@@ -81,16 +79,14 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 }
 ```
 
-
-## location
+## Type: update
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
 ---> send
 ```json
 {
-  "type": "update",
   "txid": "<uuid>",
-  "payload": {
+  "update": {
       "category": "location",
       "position" : {
         "latitude" : 45.5,
@@ -140,7 +136,7 @@ The client sends a filter message to begin a stream of [[System Nouns]] from the
 ## stream
     { "type": "stream",
       "noun": "location"
-      "stack": [ <filter elements> ]
+      "filters": [ <filter elements> ]
     }
 
 ## Filter elements
