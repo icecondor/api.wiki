@@ -28,8 +28,7 @@ Hello is the first message to be sent and received on the stream.
 <--- receive
 ```json
 {
-  "txid": "<uuid>",
-  "<type>": {
+  "hello": {
     "server_name": "<server name>"
   }
 }
@@ -42,6 +41,15 @@ Hello is the first message to be sent and received on the stream.
   "hello": {
     "device_id": "<device id>",
     "client_version: "<version id>"
+  }
+}
+```
+<--- receive (optional)
+```json
+{
+  "txid": "<uuid>",
+  "response": {
+    "action": "register_device"
   }
 }
 ```
