@@ -1,15 +1,17 @@
 ## Request/Response
----> send
+---> initiate
 ```json
 {
   "txid": "<uuid>", /*left out if no response is possible*/
-  "payload": { "<type>": { <type-specific payload> }
-             }
+  "payload": { 
+    "<type>": { 
+      <type-specific payload> 
+    }
   }
 }
 ```
 
-<--- receive
+<--- respond
 ```json
 {
   "txid": "<uuid>",
@@ -38,8 +40,10 @@ Hello is the first message to be sent and received on the stream.
 <--- receive
 ```json
 {
-  "hello": {
-    "server_name": "<server name>"
+  "payload" : {
+    "hello": {
+      "server_name": "<server name>"
+    }
   }
 }
 ```
