@@ -3,8 +3,8 @@
 ```json
 {
   "txid": "<uuid>", (left out if no response is possible)
-  "<type>": {
-     <type-specific payload>
+  "payload": { "<type>": { <type-specific payload> }
+             }
   }
 }
 ```
