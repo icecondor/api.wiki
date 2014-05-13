@@ -2,7 +2,7 @@
 ---> send
 ```json
 {
-  "txid": "<uuid>", (left out if no response is possible)
+  "txid": "<uuid>", /*left out if no response is possible*/
   "payload": { "<type>": { <type-specific payload> }
              }
   }
@@ -48,9 +48,11 @@ Hello is the first message to be sent and received on the stream.
 ```json
 {
   "txid": "<uuid>",
-  "hello": {
-    "device_id": "<device id>",
-    "client_version: "<version id>"
+  "payload": {
+    "hello": {
+      "device_id": "<device id>",
+      "client_version: "<version id>"
+    }
   }
 }
 ```
@@ -71,9 +73,11 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 ```json
 {
   "txid": "<uuid>",
-  "authenticate": {
-    "email": "<email>",
-    "password_hash": "<sha1-password-hash>",
+  "payload" : {
+    "authenticate": {
+      "email": "<email>",
+      "password_hash": "<sha1-password-hash>",
+    }
   }
 }
 ```
