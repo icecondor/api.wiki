@@ -30,7 +30,7 @@
 ```
 
 ## Endpoints
-* wss://icecondor.com/v2
+* wss://icecondor.com/api/v2
 
 ## Type: hello
 Hello is the first message to be sent and received on the stream.
