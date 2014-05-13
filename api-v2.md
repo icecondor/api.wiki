@@ -42,7 +42,8 @@ Hello is the first message to be sent and received on the stream.
 {
   "payload" : {
     "hello": {
-      "server_name": "<server name>"
+      "server_name" : "<server name>",
+      "icecondor" : "<version string>"
     }
   }
 }
