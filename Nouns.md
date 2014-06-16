@@ -33,6 +33,28 @@ v1
  * has_one device
  * has_one user
 
+v1
+```
+{
+    "_id": "ffff953d-e71b-479e-8aee-3b7d3b35ff22",
+    "_rev": "1-060d409d2f0fc9bd8b2e5aa0856d94ba",
+    "position": {
+        "accuracy": 19,
+        "altitude": 10,
+        "longitude": -122.64414168,
+        "latitude": 45.51321667
+    },
+    "username": "donpdonp",
+    "ac_power": true,
+    "battery_level": 81,
+    "velocity": 0,
+    "provider": "gps",
+    "date": "2014-04-26T04:25:13Z",
+    "type": "location",
+    "heading": 0
+}
+```
+
 ## Fence
 
 ## Group
