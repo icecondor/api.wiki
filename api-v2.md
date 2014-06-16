@@ -4,7 +4,7 @@
 {
   "jsonrpc": "2.0",
   "id": "<uuid>",
-  "method": "<action verb>"
+  "method": "<verb>"
   "params": { 
     "<verb param 1>": { /* noun. user, location, etc */ },
     "<verb param 2>": { /* noun. user, location, etc */ }
