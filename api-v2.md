@@ -1,10 +1,11 @@
-## Request/Response
+## Request/Response JSONRPC 2.0
 ---> request
 ```json
 {
-  "txid": "<uuid>",
-  "verb": "<action verb>"
-  "payload": { 
+  "jsonrpc": "2.0",
+  "id": "<uuid>",
+  "method": "<action verb>"
+  "params": { 
     "<verb param 1>": { /* noun. user, location, etc */ },
     "<verb param 2>": { /* noun. user, location, etc */ }
   }
@@ -14,9 +15,9 @@
 <--- respond
 ```json
 {
-  "txid": "<uuid from request>",
+  "id": "<uuid from request>",
   "result": {
-     <response to txid>
+     <response to request id>
   }
 }
 ```
