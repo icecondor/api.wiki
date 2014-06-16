@@ -1,5 +1,5 @@
 ## Request/Response
----> initiate
+---> request
 ```json
 {
   "txid": "<uuid>",
@@ -14,7 +14,7 @@
 <--- respond
 ```json
 {
-  "txid": "<uuid>",
+  "txid": "<uuid from request>",
   "result": {
      <response to txid>
   }
@@ -23,7 +23,7 @@
 <--- receive on error
 ```json
 {
-  "txid": "<uuid>",
+  "txid": "<uuid from request>",
   "error": {
      "code": "<code>",
      "message": "<human readable message>"
