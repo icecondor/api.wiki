@@ -5,8 +5,8 @@
   "txid": "<uuid>",
   "verb": "<action verb>"
   "payload": { 
-    "<verb param 1>": { },
-    "<verb param 2>": { }
+    "<verb param 1>": { /* noun. user, location, etc */ },
+    "<verb param 2>": { /* noun. user, location, etc */ }
   }
 }
 ```
