@@ -12,7 +12,7 @@ v1
     "username": "donpdonp",
     "email": "don.park@gmail.com",
     "password": "$2a$10$DIJn8kaRBpiGogLRyE1IJ.5/UTgo14Og6MjtfSObmYGb3XtCmzhBK",
-    "oauth_token": "abc1234",
+    "oauth_token": "abc12345",
     "friends": [
         "frontpage",
         "zenlinux"
