@@ -2,11 +2,11 @@
 ---> initiate
 ```json
 {
-  "txid": "<uuid>", /*left out if no response is possible*/
+  "txid": "<uuid>",
+  "verb": "<action verb>"
   "payload": { 
-    "<type>": { 
-      <type-specific payload> 
-    }
+    "<verb param 1>": { },
+    "<verb param 2>": { }
   }
 }
 ```
