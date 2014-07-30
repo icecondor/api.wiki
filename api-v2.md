@@ -32,8 +32,8 @@
 }
 ```
 
-## Endpoints
-* wss://icecondor.com/api/v2
+## Endpoint
+* wss://api.icecondor.com/v2
 
 ## Type: hello
 Hello is the first message to be sent and received on the stream.
@@ -72,17 +72,17 @@ Hello is the first message to be sent and received on the stream.
 }
 ```
 
-## Type: authenticate
-The api stream starts out as unauthenticated. Some commands do not need authentication.
+## Type: auth.token
+Request a session token
 
 ---> send
 ```json
 {
   "txid": "<uuid>",
   "payload" : {
-    "authenticate": {
+    "auth.token": {
       "email": "<email>",
-      "password_hash": "<sha1-password-hash>",
+      "device_id": "<device id>",
     }
   }
 }
@@ -92,7 +92,6 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 {
   "txid": "<uuid>",
   "result": {
-     "session_key": "<session key>"
   }
 }
 ```
@@ -101,7 +100,40 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
   "txid": "<uuid>",
   "error": {
      "code": "<code>",
-     "message": "Unsuccessful login."
+     "message": "Unsuccessful token request."
+  }
+}
+```
+
+## Type: auth.login
+The api stream starts out as unauthenticated. Some commands do not need authentication.
+
+---> send
+```json
+{
+  "txid": "<uuid>",
+  "payload" : {
+    "auth.token": {
+      "token": "<token>",
+      "device_id": "<device id>",
+    }
+  }
+}
+```
+<--- receive
+```json
+{
+  "txid": "<uuid>",
+  "result": {
+  }
+}
+```
+```json
+{
+  "txid": "<uuid>",
+  "error": {
+     "code": "<code>",
+     "message": "Unsuccessful authentication."
   }
 }
 ```
