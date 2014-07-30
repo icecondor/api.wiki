@@ -6,8 +6,8 @@
   "id": "<uuid>",
   "method": "<verb>"
   "params": { 
-    "<verb param 1>": { /* noun. user, location, etc */ },
-    "<verb param 2>": { /* noun. user, location, etc */ }
+    "<named param 1>": { "user" : {id:123, email:"a@b"} },
+    "<named param 2>": { "location" : {id:456, latitude: 45.5 } }
   }
 }
 ```
