@@ -105,6 +105,17 @@ Request a session token
 }
 ```
 
+Token
+```
+icecondor://android/v2/auth?access_token=<token>
+```
+
+Picked up by AndroidManifest
+```
+<data android:scheme="icecondor" />
+```
+
+
 ## Type: auth.login
 The api stream starts out as unauthenticated. Some commands do not need authentication.
 
