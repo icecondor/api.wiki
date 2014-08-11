@@ -17,7 +17,7 @@
 {
   "id": "<uuid from request>",
   "result": {
-     <response to request id>
+    "result param 1": "value 1"
   }
 }
 ```
