@@ -38,7 +38,7 @@
 ## Type: hello
 Hello is the first message to be sent and received on the stream.
 
-<--- receive
+<--- server request
 ```json
 {
   "id" : "<uuid>",
@@ -50,7 +50,7 @@ Hello is the first message to be sent and received on the stream.
 }
 ```
 
----> send (new request)
+---> client request
 ```json
 {
   "id": "<uuid>",
@@ -73,7 +73,7 @@ Hello is the first message to be sent and received on the stream.
 ## Type: auth.token
 Request a session token
 
----> send
+---> client request
 ```json
 {
   "id": "<uuid>",
@@ -116,7 +116,7 @@ Picked up by AndroidManifest
 ## Type: auth.login
 The api stream starts out as unauthenticated. Some commands do not need authentication.
 
----> send
+---> client request
 ```json
 {
   "id": "<uuid>",
