@@ -41,7 +41,7 @@ Hello is the first message to be sent and received on the stream.
 <--- receive
 ```json
 {
-  "id" : "",
+  "id" : "uuid",
   "method": "hello",
   "params": {
     "server_name" : "<server name>",
@@ -50,22 +50,22 @@ Hello is the first message to be sent and received on the stream.
 }
 ```
 
----> send
+---> send (new request)
 ```json
 {
-  "txid": "<uuid>",
-  "result": {
+  "id": "<uuid>",
+  "method": "hello",
+  "params": {
     "device_id": "<device id>",
     "client_version: "<version id>"
   }
 }
 ```
-<--- receive (optional)
+<--- receive
 ```json
 {
   "id": "<uuid>",
   "result": {
-    "action": "register_device"
   }
 }
 ```
@@ -76,26 +76,25 @@ Request a session token
 ---> send
 ```json
 {
-  "txid": "<uuid>",
+  "id": "<uuid>",
+  "method": "auth.token"
   "payload" : {
-    "auth.token": {
-      "email": "<email>",
-      "device_id": "<device id>",
-    }
+    "email": "<email>",
+    "device_id": "<device id>",
   }
 }
 ```
 <--- receive
 ```json
 {
-  "txid": "<uuid>",
+  "id": "<uuid>",
   "result": {
   }
 }
 ```
 ```json
 {
-  "txid": "<uuid>",
+  "id": "<uuid>",
   "error": {
      "code": "<code>",
      "message": "Unsuccessful token request."
@@ -120,19 +119,17 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 ---> send
 ```json
 {
-  "txid": "<uuid>",
-  "payload" : {
-    "auth.token": {
-      "token": "<token>",
-      "device_id": "<device id>",
-    }
+  "id": "<uuid>",
+  "method": "auth.login"
+  "params" : {
+    "token": "<token>",
   }
 }
 ```
 <--- receive
 ```json
 {
-  "txid": "<uuid>",
+  "id": "<uuid>",
   "result": {
   }
 }
