@@ -24,7 +24,7 @@
 <--- receive on error
 ```json
 {
-  "txid": "<uuid from request>",
+  "id": "<uuid from request>",
   "error": {
      "code": "<code>",
      "message": "<human readable message>"
@@ -41,11 +41,11 @@ Hello is the first message to be sent and received on the stream.
 <--- receive
 ```json
 {
-  "payload" : {
-    "hello": {
-      "server_name" : "<server name>",
-      "icecondor" : "<version string>"
-    }
+  "id" : "",
+  "method": "hello",
+  "params": {
+    "server_name" : "<server name>",
+    "icecondor" : "<version string>"
   }
 }
 ```
@@ -54,19 +54,17 @@ Hello is the first message to be sent and received on the stream.
 ```json
 {
   "txid": "<uuid>",
-  "payload": {
-    "hello": {
-      "device_id": "<device id>",
-      "client_version: "<version id>"
-    }
+  "result": {
+    "device_id": "<device id>",
+    "client_version: "<version id>"
   }
 }
 ```
 <--- receive (optional)
 ```json
 {
-  "txid": "<uuid>",
-  "response": {
+  "id": "<uuid>",
+  "result": {
     "action": "register_device"
   }
 }
