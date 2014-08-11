@@ -41,7 +41,7 @@ Hello is the first message to be sent and received on the stream.
 <--- receive
 ```json
 {
-  "id" : "uuid",
+  "id" : "<uuid>",
   "method": "hello",
   "params": {
     "server_name" : "<server name>",
@@ -77,10 +77,9 @@ Request a session token
 ```json
 {
   "id": "<uuid>",
-  "method": "auth.token"
+  "method": "auth.token",
   "payload" : {
     "email": "<email>",
-    "device_id": "<device id>",
   }
 }
 ```
@@ -89,6 +88,7 @@ Request a session token
 {
   "id": "<uuid>",
   "result": {
+    "status": "sent"
   }
 }
 ```
@@ -120,7 +120,7 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 ```json
 {
   "id": "<uuid>",
-  "method": "auth.login"
+  "method": "auth.login",
   "params" : {
     "token": "<token>",
   }
