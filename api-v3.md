@@ -1,4 +1,4 @@
-## 
+## inspired by jsonrpc2, using EDN
 
 send --> 
 
