@@ -2,7 +2,6 @@
 ---> request
 ```json
 {
-  "jsonrpc": "2.0",
   "id": "<uuid>",
   "method": "<verb>",
   "params": { 
