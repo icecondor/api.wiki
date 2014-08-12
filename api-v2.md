@@ -43,8 +43,8 @@ Hello is the first message to be sent and received on the stream.
   "id" : "<uuid>",
   "method": "hello",
   "params": {
-    "server_name" : "<server name>",
-    "icecondor" : "<version string>"
+    "name" : "<server name>",
+    "version": "<software version>",
   }
 }
 ```
@@ -56,7 +56,7 @@ Hello is the first message to be sent and received on the stream.
   "method": "hello",
   "params": {
     "device_id": "<device id>",
-    "client_version: "<version id>"
+    "version": "<version id>",
   }
 }
 ```
