@@ -1,3 +1,4 @@
+(Engineering spike, experimental, documentation only)
 ## inspired by jsonrpc2, using EDN
 
 send --> 
