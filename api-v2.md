@@ -3,10 +3,10 @@
 ```json
 {
   "id": "<uuid>",
-  "method": "<verb>",
+  "method": "<object.verb>",
   "params": { 
     "<named param 1>": { "user" : { "id":123, "email":"a@b"} },
-    "<named param 2>": { "location" : { "id":456, "latitude": 45.5 } }
+    "<object attribute>": { "location" : { "id":456, "latitude": 45.5 } }
   }
 }
 ```
@@ -143,14 +143,14 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 }
 ```
 
-## Type: user.location
+## Type: location.create
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
 ---> send
 ```json
 {
   "id": "<uuid>",
-  "method": "user.location",
+  "method": "location.create",
   "params": {
       "position" : {
         "latitude" : 45.5,
@@ -179,10 +179,11 @@ A location message can come from the client to record a new position. It can als
 }
 ```
 
-## Type: user.device.create
+## Type: device.create
 ```json
-{ "txid": "<txid>",
-  "register": {
+{ "id": "<txid>",
+  "method": "device.create",
+  "params": {
     "device_id": "<device_id>",
     "client" : {
       "name" : "icecondor",
@@ -199,6 +200,7 @@ A location message can come from the client to record a new position. It can als
 }
 ```
 
+# Future work
 # Streaming Filter
 
 The client sends a filter message to begin a stream of [[Nouns]] from the server (such as location).
