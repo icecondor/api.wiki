@@ -5,8 +5,8 @@
   "id": "<uuid>",
   "method": "<object.verb>",
   "params": { 
-    "<named param 1>": { "user" : { "id":123, "email":"a@b"} },
-    "<object attribute>": { "location" : { "id":456, "latitude": 45.5 } }
+    "<object attribute>": { "<type>" : { "id":123, "<attr2>":"<value>"} },
+    "<location>": { "location" : { "id":456, "latitude": 45.5 } }
   }
 }
 ```
