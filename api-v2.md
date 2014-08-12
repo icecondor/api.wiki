@@ -143,15 +143,15 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
 }
 ```
 
-## Type: report
+## Type: user.location
 
 A location message can come from the client to record a new position. It can also come from the server to the client to report a historical position.
 ---> send
 ```json
 {
-  "txid": "<uuid>",
-  "report": {
-      "category": "location",
+  "id": "<uuid>",
+  "method": "user.location",
+  "params": {
       "position" : {
         "latitude" : 45.5,
         "longitude" : -122.5,
@@ -179,7 +179,7 @@ A location message can come from the client to record a new position. It can als
 }
 ```
 
-## Type: register
+## Type: user.device.create
 ```json
 { "txid": "<txid>",
   "register": {
