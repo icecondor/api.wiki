@@ -69,14 +69,14 @@ Hello is the first message to be sent and received on the stream.
 }
 ```
 
-## Type: auth.token
-Request a session token
+## Type: auth.email
+Request a session token be sent to the email
 
 ---> client request
 ```json
 {
   "id": "<uuid>",
-  "method": "auth.token",
+  "method": "auth.email",
   "payload" : {
     "email": "<email>",
   }
@@ -112,14 +112,14 @@ Picked up by AndroidManifest
 ```
 
 
-## Type: auth.login
+## Type: auth.session
 The api stream starts out as unauthenticated. Some commands do not need authentication.
 
 ---> client request
 ```json
 {
   "id": "<uuid>",
-  "method": "auth.login",
+  "method": "auth.session",
   "params" : {
     "token": "<token>",
   }
