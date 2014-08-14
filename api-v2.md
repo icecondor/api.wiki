@@ -45,11 +45,12 @@ Hello is the first message to be sent and received on the stream.
   "params": {
     "name" : "<server name>",
     "version": "<software version>",
+    "session_id": "<session id>"
   }
 }
 ```
 
----> client request
+---> client request (not used)
 ```json
 {
   "id": "<uuid>",
@@ -79,6 +80,7 @@ Request a session token be sent to the email
   "method": "auth.email",
   "payload" : {
     "email": "<email>",
+    "device_id": "<device id>"
   }
 }
 ```
@@ -114,6 +116,7 @@ Picked up by AndroidManifest
 
 ## Type: auth.session
 The api stream starts out as unauthenticated. Some commands do not need authentication.
+The device key is the sha512(access_token+device_id)
 
 ---> client request
 ```json
@@ -121,7 +124,7 @@ The api stream starts out as unauthenticated. Some commands do not need authenti
   "id": "<uuid>",
   "method": "auth.session",
   "params" : {
-    "token": "<token>",
+    "device_key": "<device key>",
   }
 }
 ```
