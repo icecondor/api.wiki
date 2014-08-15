@@ -37,7 +37,7 @@
 ## Type: hello
 Hello is the first message to be sent and received on the stream.
 
-<--- server request
+<--- server hello
 ```json
 {
   "id" : "<uuid>",
@@ -50,14 +50,13 @@ Hello is the first message to be sent and received on the stream.
 }
 ```
 
----> client request (not used)
+---> client hello (not used)
 ```json
 {
   "id": "<uuid>",
   "method": "hello",
   "params": {
-    "device_id": "<device id>",
-    "version": "<version id>",
+    "version": "<version id>"
   }
 }
 ```
