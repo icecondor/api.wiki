@@ -20,7 +20,7 @@ hget session_keys session_key
   2. if session_key not found, abort
   3. if value.user_id exists in db, authenticate as user
   4. if value.email exists in db, ensure device_id exists
-  5. if value.email not in db, create user and device
+  5. if value.email not in db, if device unique, create user, create device
 
 ## scenarios
   1. new user, new device
@@ -45,7 +45,13 @@ hget session_keys session_key
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
     * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}, {hash(api_key2+device123): {device_id: device123, user_id: 1234}}]
 
-  3. existing user, new device
-    * RPC: api.email [new@user device456]
-    * RPC: api.session [hash(api_key+device456)]
+  3. haxor user, api_key known, device_id unknown, same pre-conditions as #2
+    * RPC: api.session [hash(api_key+device666)]
+    * session_key not found
+
+  4. haxor user, api_key unknown, device_id known
+    * RPC: api.email [hax@or, device123]
+    * email some@guy api_key3
+    * redis create hash(api_key3+device123) {device_id: device123, email:hax@or}
+    * email does not exist in db, device exists, stop
 
