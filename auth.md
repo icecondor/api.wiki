@@ -4,9 +4,7 @@ Session keys kept in redis. Goal: keep usefullness of a compromised key database
 
 incoming rpc 'auth.email' [email,device_id]
   1. creates api key, sent to user in email, not stored.
-  2. creates hash(api_key+device_id) = device_key 
-  3. stores device_key => device_id
-
+  2. store hash(api_key+device_id) => device_id 
 ```
 hset session_keys device_key device_id
 ```
