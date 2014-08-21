@@ -18,9 +18,9 @@ incoming rpc 'auth.session' [session_key]
 hget session_keys session_key
 ```
   2. if session_key not found, abort
-  3. load device_id, extra
-  4. if extra == hash, ensure unique user exists
-  5. ensure unique device exists
+  3. if value.user_id exists in db, authenticate as user
+  4. if value.email exists in db, ensure device_id exists
+  5. if value.email not in db, create user and device
 
 ## scenarios
   1. new user, new device
@@ -30,19 +30,20 @@ hget session_keys session_key
     * email some@guy api_key1
     * redis create hash(api_key1+device123) {device_id: device123, email:some@guy}
     * RPC: api.session [hash(api_key1+device123)]
-    * no existing email, create user, replace redis value with {device_id: device123, user_id: 1234}
+    * no existing email in db, create user and device, replace redis value with {device_id: device123, user_id: 1234}
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
     * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}]
 
   2. existing user, existing device (restore access after app logout)
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
-    * redis session keys: [{hash(api_key1+device123): device123]
+    * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}]
     * RPC: api.email [some@guy, device123]
     * email some@guy api_key2
-    * redis create hash(api_key2+device123)
+    * redis create hash(api_key2+device123) {device_id: device123, email:some@guy}
     * RPC: api.session [hash(api_key2+device123)]
+    * email exists in db, ensure device_id
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
-    * redis session keys: [{hash(api_key1+device123): device123}, {hash(api_key2+device123): device123}]
+    * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}, {hash(api_key2+device123): {device_id: device123, user_id: 1234}}]
 
   3. existing user, new device
     * RPC: api.email [new@user device456]
