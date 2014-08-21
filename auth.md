@@ -27,6 +27,7 @@ hget session_keys session_key
     * before
     * rethink users: []
     * redis session keys: []
+
   1a. api.email [new@user device123]
   1b. api.session [hash(api_key+device123)]
     * after
