@@ -37,7 +37,7 @@ hget session_keys session_key
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
     * redis session keys: [{hash(api_key1+device123): device123]
     * RPC: api.email [some@guy, device123]
-    * email new@user api_key2
+    * email some@guy api_key2
     * redis create hash(api_key2+device123)
     * RPC: api.session [hash(api_key2+device123)]
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
