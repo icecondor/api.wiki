@@ -2,7 +2,7 @@
 
 Session keys kept in redis. User accounts are kept in rethinkdb. 
 
-Goal: keep usefullness of a compromised key database to a minimum.
+Goal: keep usefullness of a compromised redis/rethinkdb to a minimum.
 
 incoming rpc 'auth.email' [email,device_id]
   1. creates api key, sent to user in email, not stored.
