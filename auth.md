@@ -33,7 +33,7 @@ hget session_keys session_key
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
     * redis session keys: [{hash(api_key1+device123): device123}]
 
-  2. existing user, existing device (restore access)
+  2. existing user, existing device (restore access after app logout)
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
     * redis session keys: [{hash(api_key1+device123): device123]
     * RPC: api.email [some@guy, device123]
