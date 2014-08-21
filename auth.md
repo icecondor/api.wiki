@@ -53,5 +53,14 @@ hget session_keys session_key
     * RPC: api.email [hax@or, device123]
     * email some@guy api_key3
     * redis create hash(api_key3+device123) {device_id: device123, email:hax@or}
+    * RPC: api.session [hash(api_key3+device123)]
     * email does not exist in db, device exists, stop
 
+  5. existing user, reinstalled app (new device id)
+    * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
+    * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}]
+    * RPC: api.email [some@guy, device456]
+    * email some@guy api_key2
+    * redis create hash(api_key2+device456) {device_id: device456, email:some@guy}
+    * RPC: api.session [hash(api_key2+device456)]
+    * email exists in db, create device
