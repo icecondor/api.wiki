@@ -18,9 +18,9 @@ incoming rpc 'auth.session' [session_key]
 hget session_keys session_key
 ```
   2. if session_key not found, abort
-  3. if value.user_id exists in db, authenticate as user
-  4. if value.email exists in db, ensure device_id exists
-  5. if value.email not in db, if device unique, create user, create device
+  3. if value.user_id exists in db, authenticate.
+  4. if value.email exists in db, ensure device_id exists, authenticate
+  5. if value.email not in db, if device unique, create user, create device, authenticate
 
 ## scenarios
   1. new user, new device
