@@ -19,8 +19,9 @@ hget session_keys session_key
 ```
   2. if session_key not found, abort
   3. if value.user_id exists in db, authenticate.
-  4. if value.email exists in db, ensure device_id exists, replace value with device_id only, authenticate
-  5. if value.email not in db, if device unique, create user, create device, replace value with device_id only, authenticate
+  4. if value.email exists in db and user owns device_id, session_key to trusted, authenticate
+  4. if value.email exists in db and device_id is unique, create device, session_key to trusted, authenticate
+  5. if value.email not in db, if device unique, create user, create device, session_key to trusted, authenticate
 
 ## scenarios
   1. new user, new device
