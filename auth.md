@@ -27,15 +27,19 @@ hget session_keys session_key
     * rethink users: []
     * redis session keys: []
     * RPC: api.email [new@user device123]
-    * RPC: api.session [hash(api_key+device123)]
+    * redis create hash(api_key1+device123)
+    * RPC: api.session [hash(api_key1+device123)]
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
-    * redis session keys: [{hash(api_key+device123): device123]
+    * redis session keys: [{hash(api_key1+device123): device123}]
 
   2. existing user, existing device (restore access)
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
-    * redis session keys: [{hash(api_key+device123): device123]
-    * RPC: api.email [new@user device123]
-    * RPC: api.session [hash(api_key+device123)]
+    * redis session keys: [{hash(api_key1+device123): device123]
+    * RPC: api.email [some@guy, device123]
+    * redis create hash(api_key2+device123)
+    * RPC: api.session [hash(api_key2+device123)]
+    * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
+    * redis session keys: [{hash(api_key1+device123): device123}, {hash(api_key2+device123): device123}]
 
   3. existing user, new device
     * RPC: api.email [new@user device456]
