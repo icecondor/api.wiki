@@ -10,7 +10,7 @@ incoming rpc 'auth.email' [email,device_id]
 ```
 hset session_keys device_key '[123ab,{device_id: "device123", email:"a"}]'
 ```
-note: no rethink access needed, unvalidated api key creation/session key storage is low.
+note: no rethink access needed, unvalidated api key creation/session key storage is low-resource/ddos resistant.
 
 incoming rpc 'auth.session' [session_key]
   1. load session_key value
