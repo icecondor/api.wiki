@@ -24,13 +24,10 @@ hget session_keys session_key
 
 ## scenarios
   1. new user, new device
-    * before
     * rethink users: []
     * redis session keys: []
-
-  1a. api.email [new@user device123]
-  1b. api.session [hash(api_key+device123)]
-    * after
+    * RPC: api.email [new@user device123]
+    * RPC: api.session [hash(api_key+device123)]
     * rethink users: [{id:123, email:some@guy}]
     * redis session keys: [{hash(api_key+device123): device123]
 
