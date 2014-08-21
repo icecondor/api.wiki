@@ -19,8 +19,8 @@ hget session_keys session_key
 ```
   2. if session_key not found, abort
   3. if value.user_id exists in db, authenticate.
-  4. if value.email exists in db, ensure device_id exists, authenticate
-  5. if value.email not in db, if device unique, create user, create device, authenticate
+  4. if value.email exists in db, ensure device_id exists, replace value with device_id only, authenticate
+  5. if value.email not in db, if device unique, create user, create device, replace value with device_id only, authenticate
 
 ## scenarios
   1. new user, new device
@@ -32,11 +32,11 @@ hget session_keys session_key
     * RPC: api.session [hash(api_key1+device123)]
     * no existing email in db, create user and device, replace redis value with {device_id: device123, user_id: 1234}
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
-    * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}]
+    * redis session keys: [{hash(api_key1+device123): {device_id: device123}}]
 
   2. existing user, existing device (restore access after app logout)
     * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
-    * redis session keys: [{hash(api_key1+device123): {device_id: device123, user_id: 1234}}]
+    * redis session keys: [{hash(api_key1+device123): {device_id: device123}}]
     * RPC: api.email [some@guy, device123]
     * email some@guy api_key2
     * redis create hash(api_key2+device123) {device_id: device123, email:some@guy}
