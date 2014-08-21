@@ -64,4 +64,4 @@ hget session_keys session_key
     * email some@guy api_key2
     * redis create hash(api_key2+device456) {device_id: device456, email:some@guy}
     * RPC: api.session [hash(api_key2+device456)]
-    * email exists in db, create device
+    * email exists in db and device_id is unique, create device
