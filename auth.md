@@ -17,10 +17,10 @@ incoming rpc 'auth.session' [session_key]
 ```
 hget session_keys session_key
 ```
-  2. if not found, abort
+  2. if session_key not found, abort
   3. load device_id, extra
-  4. if extra == hash, ensure user exists
-  5. ensure device exists
+  4. if extra == hash, ensure unique user exists
+  5. ensure unique device exists
 
 ## scenarios
   1. new user, new device
@@ -28,14 +28,16 @@ hget session_keys session_key
     * redis session keys: []
     * RPC: api.email [new@user device123]
     * RPC: api.session [hash(api_key+device123)]
-    * rethink users: [{id:123, email:some@guy}]
+    * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
     * redis session keys: [{hash(api_key+device123): device123]
 
-2. existing user, existing device (restore access)
-2a. api.email [new@user device123]
-2b. api.session [hash(api_key+device123)]
+  2. existing user, existing device (restore access)
+    * rethink users: [{id:1234, email:some@guy, devices:[device123]}]
+    * redis session keys: [{hash(api_key+device123): device123]
+    * RPC: api.email [new@user device123]
+    * RPC: api.session [hash(api_key+device123)]
 
-3. existing user, new device
-2a. api.email [new@user device456]
-2b. api.session [hash(api_key+device456)]
+  3. existing user, new device
+    * RPC: api.email [new@user device456]
+    * RPC: api.session [hash(api_key+device456)]
 
