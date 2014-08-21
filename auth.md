@@ -13,7 +13,7 @@ hset session_keys device_key [device_id, user_id]
 
 incoming rpc 'auth.session' [session_key]
   1. check session_key value
-    a. if not found, abort
-    b. if found and user_id is null, create user, associate user_id
-    c. if found and user_id, authenticate as user
+  2. if not found, abort
+  3. if found and user_id is null, create user, associate user_id
+  4. if found and user_id, authenticate as user
 
