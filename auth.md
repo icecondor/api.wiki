@@ -4,9 +4,9 @@ Session keys kept in redis. Goal: keep usefullness of a compromised key database
 
 incoming rpc 'auth.email' [email,device_id]
   1. creates api key, sent to user in email, not stored.
-  2. store hash(api_key+device_id) => device_id 
+  2. store hash(api_key+device_id) => [device_id,{email:email}]
 ```
-hset session_keys device_key device_id
+hset session_keys device_key '[123ab,{email:"a"}]'
 ```
 
 incoming rpc 'auth.session' [session_key]
@@ -15,7 +15,20 @@ incoming rpc 'auth.session' [session_key]
 hget session_keys session_key
 ```
   2. if not found, abort
-  3. load device_id
-  4. if not found, create device, create user, associate user_id-device_id
-  5. if found, load user and authenticate as user
+  3. load device_id, extra
+  4. if extra == hash, ensure user exists
+  5. ensure device exists
+
+## scenarios
+1. new user, new device
+1a. api.email [new@user device123]
+1b. api.session [hash(api_key+device123)]
+
+2. existing user, existing device (restore access)
+2a. api.email [new@user device123]
+2b. api.session [hash(api_key+device123)]
+
+3. existing user, new device
+2a. api.email [new@user device456]
+2b. api.session [hash(api_key+device456)]
 
