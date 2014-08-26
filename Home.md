@@ -1,6 +1,5 @@
 ## API
-The [[api overview]] allows clients to communicate with the server.
-Tell the system what messages are interesting by sending in JSON.
+The [[api overview]] describes how clients to communicate with the server using JSON-RPC.
 
 ## Nouns
 
