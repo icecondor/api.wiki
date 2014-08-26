@@ -1,4 +1,4 @@
-## auth
+## API v2 auth
 
 Session keys kept in redis. User accounts are kept in rethinkdb. 
 
