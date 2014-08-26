@@ -23,6 +23,12 @@ v1
 }
 ```
 
+v2
+```json
+{
+}
+```
+
 ## Device
  * string device_id
  * string name
