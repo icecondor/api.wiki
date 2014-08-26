@@ -11,7 +11,7 @@
 
 **2014-Summer**
 [[API /v2|api v2]]
- * Authentication (password to simple session key)
+ * Authentication (session key in email/no passwords)
  * RPC Format
  * Multiple device support
  * Event reporting
