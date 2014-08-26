@@ -23,7 +23,7 @@ v1
 }
 ```
 
-v2
+v2 table 'users'
 ```json
 {
     "id": "824e612c-cb88-4b5c-9567-7e6c3a9eb012",
