@@ -1,5 +1,5 @@
 ## API
-The [[api]] allows clients to communicate with the server.
+The [[api overview]] allows clients to communicate with the server.
 Tell the system what messages are interesting by sending in JSON.
 
 ## Nouns
