@@ -26,6 +26,11 @@ v1
 v2
 ```json
 {
+    "id": "824e612c-cb88-4b5c-9567-7e6c3a9eb012",
+    "email": don.park@gmail.com,
+    "devices": [
+        "device-4a420471-1eec-41fa-adf9-06953120cc8a"
+    ]
 }
 ```
 
