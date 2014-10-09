@@ -7,6 +7,7 @@ System [[Nouns]] describe concepts in the system such as a user, a device, and a
 
 ## Storage
   * couchdb -> rethinkdb
-    * geojson point (location updates)
-    * geojson polygon (fences)
-    * geoindex potential
+    * geospacial indexes/queries (v0.15)
+
+[[Friending]]
+
