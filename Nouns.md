@@ -47,9 +47,13 @@ v2 table 'users'
 }
 ```
 
-v2 user authentication table - kept in redis. there is a pre-existing state where the user record only exists in redis. this keeps the server load very low by not touching the database when a user puts in a new email address and no user document is created until first use. You can see this in key#107/value#108. 
+## user authentication 
+v2
+
+authentication table - kept in redis. 
 
 After first use a user document is created for the email address with a unique id. the redis table contains a key that is valid only for the user/device pair. there is a special device id called 'browser' to avoid the problems of assigning a unique device id to each browser instance.
+
 
 ```redis
 127.0.0.1:6379> hgetall session_keys
