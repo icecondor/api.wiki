@@ -120,6 +120,40 @@ v2
 }
 ```
 
+## Heartbeat
+
+```json
+{
+
+    "battery": {
+        "percentage": 0
+    } ,
+    "class": "com.icecondor.eaglet.db.activity.HeartBeat" ,
+    "date": "2014-10-07T22:34:39.070Z" ,
+    "device_id": "device-121f83ff-11d0-4e88-aac8-63c803889b7c" ,
+    "id": "0012ef6f-5ef6-4e96-bafe-faa3e9cd4480" ,
+    "type": "heartbeat" ,
+    "user_id": "7984bfd3-b37d-4017-a6b7-z1855d625075"
+
+}
+```
+
+## Status Report
+
+```json
+{
+
+    "client_count": 1 ,
+    "date": "2014-10-17T17:40:33.382Z" ,
+    "freemem": 91529216 ,
+    "id": "0042d88b-abc9-4e70-82d9-12928ecb572f" ,
+    "msg_rate": 0 ,
+    "server": "icecondor-ae" ,
+    "type": "status_report" ,
+    "version": "2-2d75e6f"
+
+}
+```
 
 ## Fence
 
