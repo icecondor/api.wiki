@@ -83,20 +83,22 @@ v1
 {
     "_id": "ffff953d-e71b-479e-8aee-3b7d3b35ff22",
     "_rev": "1-060d409d2f0fc9bd8b2e5aa0856d94ba",
+    "type": "location",
+
+    "provider": "gps",
     "position": {
         "accuracy": 19,
         "altitude": 10,
         "longitude": -122.64414168,
         "latitude": 45.51321667
     },
-    "username": "donpdonp",
     "ac_power": true,
     "battery_level": 81,
     "velocity": 0,
-    "provider": "gps",
     "date": "2014-04-26T04:25:13Z",
-    "type": "location",
     "heading": 0
+
+    "username": "donpdonp",
 }
 ```
 
@@ -109,9 +111,9 @@ v2
 
     "provider": "gps" ,
     "accuracy": 39 ,
-    "date": "2014-10-17T16:39:23.971Z" ,
     "latitude": 45.53604764 ,
     "longitude": -122.68711229 ,
+    "date": "2014-10-17T16:39:23.971Z" ,
 
     "user_id": "7984bfd3-b37d-4017-a6b7-e6855d625075" ,
     "device_id": "device-121f83ff-11d0-4e88-a8c8-63c803889b7c" ,
