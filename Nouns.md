@@ -72,6 +72,8 @@ After first use a user document is created for the email address with a unique i
  * string makemodel
  * has_one user
 
+Not implemented yet
+
 ## Location
  * has_one device
  * has_one user
