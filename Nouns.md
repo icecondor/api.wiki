@@ -5,7 +5,7 @@
  * has_many devices
 
 v1
-```
+```json
 {
     "_id": "2af33a50926ec2e509887b33e6071073",
     "_rev": "6-84e8218b032cf32818d77f45fc5b1205",
@@ -26,11 +26,24 @@ v1
 v2 table 'users'
 ```json
 {
-    "id": "824e612c-cb88-4b5c-9567-7e6c3a9eb012",
-    "email": don.park@gmail.com,
+
+    "access": {
+        "public": true
+    } ,
     "devices": [
-        "device-4a420471-1eec-41fa-adf9-06953120cc8a"
-    ]
+        "device-121f83ff-11d0-4e88-a8c8-63c853889b7c" ,
+        "browser" ,
+        "181687b2-8b6a-4224-ba8a-bf3ff848412a"
+    ] ,
+    "email": don.park@gmail.com, »
+    "friends": [
+        "99754564-e864-4039-82b7-31d24e54d763" ,
+        "2986965e-7e1e-4e2f-8382-9c7d90d91dab" ,
+        "5a39a38b-9342-4518-aa86-b2a80ccfccca"
+    ] ,
+    "id": "7984bfd3-b37d-4017-a6b7-z1855d625075" ,
+    "username": "donpdonp"
+
 }
 ```
 
