@@ -103,17 +103,18 @@ v1
 v2
 ```json
 {
-
-    "accuracy": 39 ,
-    "class": "com.icecondor.eaglet.db.activity.GpsLocation" ,
-    "date": "2014-10-17T16:39:23.971Z" ,
-    "device_id": "device-121f83ff-11d0-4e88-a8c8-63c803889b7c" ,
     "id": "39660d0f-e051-4ecf-87cc-308fc8150e09" ,
+    "class": "com.icecondor.eaglet.db.activity.GpsLocation" ,
+    "type": "location" ,
+
+    "provider": "gps" ,
+    "accuracy": 39 ,
+    "date": "2014-10-17T16:39:23.971Z" ,
     "latitude": 45.53604764 ,
     "longitude": -122.68711229 ,
-    "provider": "gps" ,
-    "type": "location" ,
-    "user_id": "7984bfd3-b37d-4017-a6b7-e6855d625075"
+
+    "user_id": "7984bfd3-b37d-4017-a6b7-e6855d625075" ,
+    "device_id": "device-121f83ff-11d0-4e88-a8c8-63c803889b7c" ,
 }
 ```
 
