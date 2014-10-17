@@ -35,7 +35,7 @@ v2 table 'users'
         "browser" ,
         "181687b2-8b6a-4224-ba8a-bf3ff848412a"
     ] ,
-    "email": don.park@gmail.com, »
+    "email": "don.park@gmail.com" ,
     "friends": [
         "99754564-e864-4039-82b7-31d24e54d763" ,
         "2986965e-7e1e-4e2f-8382-9c7d90d91dab" ,
