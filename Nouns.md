@@ -58,7 +58,7 @@ v2 table 'users'
  * has_one user
 
 v1
-```
+```json
 {
     "_id": "ffff953d-e71b-479e-8aee-3b7d3b35ff22",
     "_rev": "1-060d409d2f0fc9bd8b2e5aa0856d94ba",
