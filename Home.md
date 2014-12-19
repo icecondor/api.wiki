@@ -1,5 +1,5 @@
 ## API
-The [[api overview]] describes how clients to communicate with the server using JSON-RPC.
+The [[overview]] describes how clients to communicate with the server using JSON-RPC.
 
 ## Nouns
 
