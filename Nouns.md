@@ -46,6 +46,17 @@ v2 table 'users'
 
 }
 ```
+v2 access update (not implemented yet)
+```json
+{
+    "access": {
+        "location.read": [ "123abc-abc123", "public" ],
+        "location.write": [ ],
+        "user.read": [ ],
+        "user.write": [ ]
+    }
+}
+```
 
 ## user authentication 
 v2
