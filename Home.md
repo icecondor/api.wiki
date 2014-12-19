@@ -1,9 +1,13 @@
 ## API
-The [[overview]] describes how clients to communicate with the server using JSON-RPC.
+The [[Overview]] describes how clients to communicate with the server using JSON-RPC.
 
 ## Nouns
 
 System [[Nouns]] describe concepts in the system such as a user, a device, and a location.
+
+## Verbs
+
+System [[Verbs]] describe actions taken, usually involving one or more nouns.
 
 ## Storage
   * couchdb -> rethinkdb
