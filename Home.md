@@ -13,5 +13,6 @@ System [[Verbs]] describe actions taken, usually involving one or more nouns.
   * couchdb -> rethinkdb
     * geospacial indexes/queries (v0.15)
 
-[[Friending]]
+## Access
+  * user.access -> { rule_name: { details }
 
