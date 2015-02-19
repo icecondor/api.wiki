@@ -2,6 +2,8 @@
 ## User record
 
 ```json
-{ "access": { "<uuid>": { "scopes": ['read', 'write'] }
+{ "email": "popular@user",
+  "access": { "<uuid>": { "scopes": ["read", "write"] },
+              "<uuid>": { "scopes": ["read"] } }
 }
 ```
