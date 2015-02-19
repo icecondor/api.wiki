@@ -14,5 +14,5 @@ System [[Verbs]] describe actions taken, usually involving one or more nouns.
     * geospacial indexes/queries (v0.15)
 
 ## Access
-  * user.access -> { rule_name: { details }
+  * user.access -> { rule_name: { details } ]
 
