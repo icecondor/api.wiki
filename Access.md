@@ -1,7 +1,7 @@
 
 ## User record
 
-```json
+```ruby
 { access: { uuid: { scopes: ['read', 'write'] }
 }
 ```
