@@ -24,4 +24,9 @@
   * Heartbeat
   * config: tracking on/off
 
+**2015-Spring**
+  * Efficiency metric
+  * Privacy fence
+  * Fence your friends
+  * Fence triggers
 
