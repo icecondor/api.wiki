@@ -107,9 +107,9 @@ v1
     "battery_level": 81,
     "velocity": 0,
     "date": "2014-04-26T04:25:13Z",
-    "heading": 0
+    "heading": 0,
 
-    "username": "donpdonp",
+    "username": "donpdonp"
 }
 ```
 
