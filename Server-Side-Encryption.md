@@ -16,7 +16,6 @@
   * user,date: cleartext
   * location: crypted. 
     * encrypted properties
-      * distance from another point
       * direction from another point
 
 ## Parallel dimention
