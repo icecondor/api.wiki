@@ -1,5 +1,5 @@
 
-* https://www.zerodb.io/
+inspired by zerodb.io
 
 ## layered on rethink
 
