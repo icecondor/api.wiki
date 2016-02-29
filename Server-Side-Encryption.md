@@ -11,6 +11,14 @@
   * Fence list: filter by user
   * Fence trigger: last location, inside any fence.
 
+## encryption features
+
+  * user,date: cleartext
+  * location: crypted. 
+    * encrypted properties
+      * distance from another point
+      * direction from another point
+
 ## Parallel dimention
 
  Client secret: an offset to lat/lng. Locations are 'distorted' before sending to server. Points are   on their own map coordinate system. fail: Distances between points are the same. Mapping lots of points will draw a map of the city in the new system.
