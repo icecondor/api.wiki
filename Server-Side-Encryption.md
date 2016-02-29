@@ -11,7 +11,7 @@
   * Fence list: filter by user
   * Fence trigger: last location, inside any fence.
 
-## encryption features
+## Partial encryption
 
   * user,date: cleartext
   * location: crypted. 
