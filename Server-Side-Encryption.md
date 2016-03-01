@@ -19,14 +19,10 @@
 
 ## Fence Support ideas
 
-### Partial Encryption
+### Partial Encryption / obfusticated coordinate system
 
-  * user,date: cleartext
-  * location: crypted. 
-    * encrypted properties
-      * direction from another point
-
-## Parallel dimention
+  * encrypted properties given two encrypted points
+    * determine direction between points
 
  Client secret: an offset to lat/lng. Locations are 'distorted' before sending to server. Points are   on their own map coordinate system. fail: Distances between points are the same. Mapping lots of points will draw a map of the city in the new system.
 
