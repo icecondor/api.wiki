@@ -7,9 +7,11 @@
 
 ## Commons queries
 
-  * User page view, last 100 points: filter on user id and date. order by date. (level 1)
-  * Fence list: filter by user (level 1)
-  * Fence trigger: last location, inside any fence. (level 2)
+  * Level 1
+    * User page view, last 100 points: filter on user id and date. order by date. 
+    * Fence list: filter by user
+  * Level 2
+    * Fence trigger: last location, inside any fence.
 
 ## Basic encryption (level 1)
   * two-way cipher for lat/lng fields only. client owns secret.
