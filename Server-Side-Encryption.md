@@ -1,5 +1,5 @@
 
-inspired by zerodb.io
+(inspired by zerodb.io)
 
 ## layered on rethink
 
@@ -11,7 +11,15 @@ inspired by zerodb.io
   * Fence list: filter by user
   * Fence trigger: last location, inside any fence.
 
-## Partial encryption
+## Basic encryption
+  * two-way cipher for lat/lng fields only. client owns secret.
+  * client secret is stored server-side using a public key
+  * each friend has a copy of the secret, encrypted with that user's public key
+  * location records returned as normal. client side decrypts secret with private key, uses secret to decrypt lat/lng
+
+## Fence Support ideas
+
+### Partial Encryption
 
   * user,date: cleartext
   * location: crypted. 
