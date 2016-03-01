@@ -17,6 +17,9 @@
   * each friend has a copy of the secret, encrypted with that user's public key
   * location records returned as normal. client side decrypts secret with private key, uses secret to decrypt lat/lng
 
+  * Server side features such as fences are lost
+  * service becomes dumb storage. Maybe this opens the door to federated storage services?
+
 ## Fence Support ideas
 
 ### Partial Encryption / obfusticated coordinate system
