@@ -24,10 +24,10 @@
   * encrypted properties given two encrypted points
     * determine direction between points
 
- Client secret: an offset to lat/lng. Locations are 'distorted' before sending to server. Points are   on their own map coordinate system. fail: Distances between points are the same. Mapping lots of points will draw a map of the city in the new system.
+Client secret: an offset to lat/lng. Locations are 'distorted' before sending to server. Points are   on their own map coordinate system. fail: Distances between points are the same. Mapping lots of points will draw a map of the city in the new system.
 
- Instead of a fixed offset, a client algorithm that distorts distances by a variable amount. a wavey line, deterministically established by a client secret. This works for storage. Makes client side fence detection impossible. update: thats plain old encryption.
+Instead of a fixed offset, a client algorithm that distorts distances by a variable amount. a wavey line, deterministically established by a client secret. This works for storage. Makes client side fence detection impossible. update: thats plain old encryption.
 
-  For fence alerts, detecting a point inside a polygon. An algo that isn't dependent on distance, but NSEW of a point. Is that enough to determine inside or not? Is it so much as to make distortion useless?
+For fence alerts, detecting a point inside a polygon. An algo that isn't dependent on distance, but NSEW of a point. Is that enough to determine inside or not? Is it so much as to make distortion useless?
 
 
