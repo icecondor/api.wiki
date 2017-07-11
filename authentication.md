@@ -1,4 +1,4 @@
-# Registration
+# New Device Registration
 
 Locations are created per-device. A device has a token that allows a client to authenticate and write new entries. 
 
