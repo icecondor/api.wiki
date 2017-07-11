@@ -21,6 +21,15 @@ https://icecondor.com/auth/device_key-f80cce20-6680-11e7-b663-0b1c838574f1
 
 Now we have both pieces, the device id and key. Use sha256 on the device id + device key as one string, and base64 that string to get the auth token.
 
+```
+$ irb
+irb(main):001:0> require 'digest'
+irb(main):002:0> require "base64"
+irb(main):003:0> dId = "device-2017jul10-sample"
+irb(main):003:0> dKey = "device_key-f80cce20-6680-11e7-b663-0b1c838574f1"
+irb(main):008:0> Base64.encode64(Digest::SHA2.hexdigest(dId+dKey))
+=> "....="
+```
 
 
 # Authentication
