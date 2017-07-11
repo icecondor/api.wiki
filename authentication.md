@@ -8,8 +8,8 @@ Creating a device is a matter of issuing an "auth.email" message with a device i
 $ ./wscat wss://api.icecondor.com/v2
 connected to wss://api.icecondor.com/v2
 {"id":"018835a2","method":"hello","params":{"name":"mx.icecondor.com","version":"2-0317ba0"}}
-{"id": "00000aa","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
-{"id":"00000aa","result":{"status":"OK"}}
+{"id":"000000aa","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
+{"id":"000000aa","result":{"status":"OK"}}
 
 ```
 Look in your inbox for subject "IceCondor Phone Activation Link"
