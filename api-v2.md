@@ -115,7 +115,7 @@ Picked up by AndroidManifest
 
 ## Type: auth.session
 The api stream starts out as unauthenticated. Some commands do not need authentication.
-The device key is the sha512(access_token+device_id)
+The device key is the base64(sha256.hex(access_token+device_id))
 
 ---> client request
 ```json
