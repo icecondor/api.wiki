@@ -2,15 +2,13 @@
 
 Locations are created per-device. A device has a token that allows a client to authenticate and write new entries. 
 
-Creating a token is a matter of giving a device id (user generated), receiving a device key (server generated) via email, and hashing the two to create an auth key. In the conversation below, fill in the device_id with any unique string starting with device-, and your email. (Note that messages are delimited by newline)
-
+Creating a device is a matter of issuing an "auth.email" message with a device id (user generated) and receiving a device key (server generated) via email, and hashing the two to create an auth key. In the conversation below, fill in the device_id with any unique string starting with device-, and your email. (Note that messages are delimited by newline)
 
 ```
 $ ./wscat wss://api.icecondor.com/v2
 connected to wss://api.icecondor.com/v2
 {"id":"018835a2","method":"hello","params":{"name":"mx.icecondor.com","version":"2-0317ba0"}}
-{ "id": "0", "method": "auth.email", "params" : { "email": "icecondor@docs.example", "device_id": "device-2017
-jul10-sample" }}
+{ "id": "0", "method": "auth.email", "params" : { "email": "icecondor@docs.example", "device_id": "device-2017jul10-sample" }}
 {"id":"0","result":{"status":"OK"}}
 
 ```
