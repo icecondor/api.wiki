@@ -2,7 +2,7 @@
 
 Location records in IceCondor are created per-device. A device has a token that allows a client to authenticate and write new entries. 
 
-Creating a device is a matter of issuing an "auth.email" message with a device id (user generated) and receiving a device key (server generated) via email, and hashing the two to create an auth key. In the conversation below, fill in the device_id with any unique string starting with device-, and your email. (Note that messages are delimited by newline)
+Creating a device is a matter of issuing an "auth.email" message with a device id (user generated) and receiving a device key (server generated) via email, and hashing the two to create an auth key. In the conversation below, fill in the device_id with any unique string starting with device-, and your email. (Note that json messages must be contained to a single line)
 
 ```
 $ ./wscat wss://api.icecondor.com/v2
