@@ -1,6 +1,8 @@
 # Registration
 
-Locations are created per-device. A device has a token that allows a client to write new entries. Creating a token is a matter of giving a device id, receiving an email token, and hashing the two to create a device key. In the conversation below, fill in the device_id with any unique string starting with device-, and your email.
+Locations are created per-device. A device has a token that allows a client to authenticate and write new entries. 
+
+Creating a token is a matter of giving a device id (user generated), receiving a device key (server generated) via email, and hashing the two to create an auth key. In the conversation below, fill in the device_id with any unique string starting with device-, and your email. (Note that messages are delimited by newline)
 
 
 ```
@@ -16,8 +18,14 @@ Look in your inbox for subject "IceCondor Phone Activation Link"
 ```
 https://icecondor.com/auth/device_key-f80cce20-6680-11e7-b663-0b1c838574f1
 ```
-hash the device id with the device key url fragment to get the actual device key.
+
+Now we have both pieces, the device id and key. Use sha256 on the device id + device key as one string, and base64 that string to get the auth token.
+
 
 
 # Authentication
+```
+{"id":"0","method":"auth.session","params":{"device_key":"...base64 data...=="}}
+
+```
 
