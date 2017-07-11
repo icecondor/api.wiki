@@ -77,7 +77,7 @@ Request a session token be sent to the email
 {
   "id": "<uuid>",
   "method": "auth.email",
-  "payload" : {
+  "params" : {
     "email": "<email>",
     "device_id": "<device id>"
   }
