@@ -16,6 +16,7 @@ Send the auth.email message to establish a device id.
 ```
 {"id":"000000aa","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
 ```
+```
 {"id":"000000aa","result":{"status":"OK"}}
 ```
 Look in your inbox for subject "IceCondor Phone Activation Link"
