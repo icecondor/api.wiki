@@ -12,7 +12,7 @@ connected to wss://api.icecondor.com/v2
 {"id":"018835a2","method":"hello","params":{"name":"mx.icecondor.com","version":"2-0317ba0"}}
 ```
 
-use the auth.email message to start the process
+Send the auth.email message to establish a device id.
 ```
 {"id":"000000aa","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
 ```
