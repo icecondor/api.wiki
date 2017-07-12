@@ -12,13 +12,13 @@ connected to wss://api.icecondor.com/v2
 {"id":"018835a2","method":"hello","params":{"name":"mx.icecondor.com","version":"2-0317ba0"}}
 ```
 
-Send the auth.email message to associate a device id to your account/email address.
+Send the auth.email message to associate a device id to your account/email address. (id can be any value)
 ```
-{"id":"000000aa","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
+{"id":"123","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
 ```
 Icecondor responds with OK
 ```
-{"id":"000000aa","result":{"status":"OK"}}
+{"id":"123","result":{"status":"OK"}}
 ```
 Look in your inbox for subject "IceCondor Phone Activation Link"
 ```
