@@ -14,11 +14,8 @@ connected to wss://api.icecondor.com/v2
 
 Send the auth.email message to associate a device id to your account/email address. (id can be any value)
 ```
-{"id":"123","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
-```
-Icecondor responds with OK
-```
-{"id":"123","result":{"status":"OK"}}
+< {"id":"123","method":"auth.email","params":{"email":"icecondor@docs.example", "device_id":"device-2017jul10-sample"}}
+> {"id":"123","result":{"status":"OK"}}
 ```
 Look in your inbox for subject "IceCondor Phone Activation Link". The link in the body of the email contains the device key.
 ```
