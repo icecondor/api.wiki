@@ -20,7 +20,7 @@ Icecondor responds with OK
 ```
 {"id":"123","result":{"status":"OK"}}
 ```
-Look in your inbox for subject "IceCondor Phone Activation Link"
+Look in your inbox for subject "IceCondor Phone Activation Link". The link in the body of the email contains the device key.
 ```
 https://icecondor.com/auth/device_key-f80cce20-6680-11e7-b663-0b1c838574f1
 ```
