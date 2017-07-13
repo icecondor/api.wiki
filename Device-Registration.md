@@ -32,14 +32,14 @@ $ irb
 irb(main):001:0> require 'digest'
 irb(main):003:0> dId = "device-2017jul10-sample"
 irb(main):003:0> dKey = "device_key-f80cce20-6680-11e7-b663-0b1c838574f1"
-irb(main):008:0> Digest::SHA2.base64digest(dId+dKey))
-=> "....="
+irb(main):008:0> Digest::SHA2.base64digest(dId+dKey)
+=> "LCj8F8X6LVc22s4HvYg4NdpugayXnBYQGw/nC3HHzRo="
 ```
-
+The auth key can be used in an auth.session message.
 
 # Authentication
 ```
-{"id":"0","method":"auth.session","params":{"device_key":"...base64 data...=="}}
-
+< {"id":"0","method":"auth.session","params":{"device_key":"LCj8F8X6LVc22s4HvYg4NdpugayXnBYQGw/nC3HHzRo="}}
+> {"id":"0","result":{"user":{"id":"c0b190d2-ed9c-4346-be43-2084ad041fca"}}}
 ```
 
