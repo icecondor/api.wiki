@@ -18,7 +18,7 @@ $ ./wsscat wss://api.icecondor.com/v2
 ```
 
 The response to the stream.follow method (note the id associates the response to the request) is 
-1) a "stream id" 2) a list of friends and 3) a mapping of user_id to username.
+ a "stream id", a list of friends, and a mapping of user_id to username.
 ```
 {"id":"1","result":{"stream_id":"8474d846","added":[{"id":"c0000b-bbb","username":"someuser"}]}}
 ```
