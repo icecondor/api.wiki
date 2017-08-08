@@ -17,5 +17,13 @@ $ ./wsscat wss://api.icecondor.com/v2
 {"id":"1","method":"stream.follow","params":{"type":"location","follow":true}}
 ```
 
+The response to the stream.follow method (note the id associates the response to the request) is a list of friends and a mapping of user_id to username.
+```
+{"id":"1","result":{"stream_id":"8474d846","added":[{"id":"c0000b-bbb","username":"someuser"}]}}
+```
+
 For each friend on your list, the most recent point will be sent immediately. For as long as the websocket is held open, new updates will be delivered as they are received.
 
+```
+{"id":"8474d846","result":{"user_id":"c0000b-bbb", "latitude": ... "longitude": ...}}
+```
