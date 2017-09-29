@@ -4,7 +4,7 @@ Location records in IceCondor are created per-device. A device has a token that 
 
 Creating a device is a matter of issuing an "auth.email" message with a device id (user generated) and receiving a device secret (server generated) via email, and hashing the two to create an device key. In the conversation below, fill in your email and the device_id with any unique string starting with "device-". (Note that json messages must be contained to a single line)
 
-On connection, icecondor says hello.
+On websocket connection, icecondor says hello. Use any websocket tool.
 
 ```
 $ ./wscat wss://api.icecondor.com/v2
@@ -40,3 +40,16 @@ The device key can be used to authenticate to icecondor using an auth.session me
 > {"id":"0","result":{"user":{"id":"c0b190d2-ed9c-4346-be43-2084ad041fca"}}}
 ```
 
+# Websocket tool
+A websocket tool is available inthe icecondor/api repo as wscat. Another option is wsd written in go.
+
+```
+$ mkdir websockettool; cd websockettool
+$ GOPATH=`pwd` go get github.com/alexanderGugel/wsd
+$ ./bin/wsd -insecureSkipVerify -url wss://api.icecondor.com/v2
+connecting to wss://api.icecondor.com/v2 from http://localhost/...
+successfully connected to wss://api.icecondor.com/v2
+
+< {"id":"c68790c1","method":"hello","params":{"name":"mx.icecondor.com","version":"2-undefined"}}
+>
+```
