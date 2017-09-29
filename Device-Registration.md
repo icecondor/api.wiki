@@ -46,6 +46,9 @@ A websocket tool is available in this repo as wscat.
 $ git clone https://github.com/icecondor/api ; cd api
 $ npm install
 $ ./wscat wss://api.icecondor.com/v2
+connected to wss://api.icecondor.com/v2
+{"id":"f651d790","method":"hello","params":{"name":"mx.icecondor.com","version":"2-undefined"}}
+
 ```
 
 Another option is wsd written in go.
