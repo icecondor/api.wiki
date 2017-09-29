@@ -41,7 +41,14 @@ The device key can be used to authenticate to icecondor using an auth.session me
 ```
 
 # Websocket tool
-A websocket tool is available inthe icecondor/api repo as wscat. Another option is wsd written in go.
+A websocket tool is available in this repo as wscat. 
+```
+$ git clone https://github.com/icecondor/api ; cd api
+$ npm install
+$ ./wscat wss://api.icecondor.com/v2
+```
+
+Another option is wsd written in go.
 
 ```
 $ mkdir websockettool; cd websockettool
