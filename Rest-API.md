@@ -7,5 +7,7 @@ Payload is GEOJSON with extra steps https://github.com/icecondor/api/blob/master
 
 # Owntracks Android
 Menu -> Preferences -> Connection
-Mode -> Price HTTP
+
+Mode -> Private HTTP
+
 Host -> https://api.icecondor.com/rest/activity/add?token=device_token
