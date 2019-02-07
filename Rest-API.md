@@ -11,3 +11,5 @@ Menu -> Preferences -> Connection
 Mode -> Private HTTP
 
 Host -> `https://api.icecondor.com/rest/activity/add?token=device_token`
+
+Recommended settings: Significant Changes Monitoring Mode, 200m trigger
