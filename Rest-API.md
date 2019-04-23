@@ -17,4 +17,4 @@ Recommended settings: Significant Changes Monitoring Mode, 200m trigger
 ### PhoneTrack (in development)
 https://f-droid.org/en/packages/net.eneiluj.nextcloud.phonetrack/
 
-https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&alt=%ALT&acc=%ACC&timestamp=%TIMESTAMP&batt=%BATT&token=<TOKEN_HERE>
+`https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&alt=%ALT&acc=%ACC&timestamp=%TIMESTAMP&batt=%BATT&token=<TOKEN_HERE>`
