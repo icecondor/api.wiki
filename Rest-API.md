@@ -24,3 +24,5 @@ Title: `IceCondor`
 Target Address: `https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&alt=%ALT&acc=%ACC&timestamp=%TIMESTAMP&batt=%BATT&token=<TOKEN_HERE>`
 
 Use POST Method: Checked
+
+_Note: Any trailing `=` in the IceCondor API key should be removed when entered into the PhoneTrack dialog. The IceCondor API knows how to cope with this.
