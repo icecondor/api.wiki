@@ -25,4 +25,4 @@ Target Address: `https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&a
 
 Use POST Method: Checked
 
-_Note: Any trailing `=` in the IceCondor API key should be removed when entered into the PhoneTrack dialog. The IceCondor API knows how to cope with this.
+_Note: Any trailing `=` in the IceCondor API key should be removed when entered into the PhoneTrack dialog. The IceCondor API knows how to cope with this._
