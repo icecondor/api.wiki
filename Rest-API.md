@@ -23,5 +23,6 @@ Title: `IceCondor`
 Target Address: `https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&alt=%ALT&acc=%ACC&timestamp=%TIMESTAMP&batt=%BATT&token=<TOKEN_HERE>`
 
 Use POST Method: Checked
-
+Minimum distance: 0
+Minimum time: 60 (seconds)
 Important: From the settings menu, change Location providers from GPS to Network (or Network and GPS if you prefer)
