@@ -18,11 +18,10 @@ Recommended settings: Significant Changes Monitoring Mode, 200m trigger
 https://f-droid.org/en/packages/net.eneiluj.nextcloud.phonetrack/
 
 "Plus" Button -> New Custom Log Job
-
 Title: `IceCondor`
 
 Target Address: `https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&alt=%ALT&acc=%ACC&timestamp=%TIMESTAMP&batt=%BATT&token=<TOKEN_HERE>`
 
 Use POST Method: Checked
 
-_Note: Any trailing `=` in the IceCondor API key should be removed when entered into the PhoneTrack dialog. The IceCondor API knows how to cope with this._
+Important: From the settings menu, change Location providers from GPS to Network (or Network and GPS if you prefer)
