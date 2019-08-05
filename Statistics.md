@@ -4,3 +4,19 @@
   * Reporting accuracy (correlate with location?)
   * Accuracy score over a time duration
   * OpenSignal database to predict when a route will lead to signal loss
+
+## Location Stream
+
+[ l1, l2, l3, .. ] 
+
+
+```
+stats block { 
+  last_reporting_spacing: 3 minutes
+  length_of_last_reporting_spacing_steady: 5 hours
+  reporting_variability_history: [] 0.0-1.0 (0 steady, 1 unpredictable)
+}
+```
+
+a change in steady state comes from a halving or doubling (base2 change)
+ 
