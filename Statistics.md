@@ -19,4 +19,9 @@ stats block {
 ```
 
 a change in steady state comes from a halving or doubling (base2 change)
- 
+
+## queries
+
+Given a start time (usually now)
+ * how far back do points go given a min time gap of x min and a min distance accuracy gap of y meters.
+ * what is the time gap with the lowest variance over the last x minutes
