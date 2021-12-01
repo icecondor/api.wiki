@@ -1,6 +1,22 @@
 ### Generate an API token
 From the 'Device' menu on icecondor.com, create a new device then use 'Generate API Key' to get a `device token`. Use the device token in the url below.
 
+### Owntracks 
+
+Install from https://owntracks.org/
+
+#### Android Setup
+
+Menu -> Preferences -> Connection
+
+Mode -> Private HTTP
+
+Host -> `https://api.icecondor.com/rest/activity/add?token=device_token`
+
+Recommended settings: Significant Changes Monitoring Mode, 200m trigger
+
+
+
 ### PhoneTrack [F-droid appstore only]
 https://f-droid.org/en/packages/net.eneiluj.nextcloud.phonetrack/
 
@@ -21,13 +37,4 @@ Target Address: `https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&a
 Settings -> Receiver Endpoint
 
 `https://api.icecondor.com/rest/activity/add?token=device_token`
-
-### Owntracks Android
-Menu -> Preferences -> Connection
-
-Mode -> Private HTTP
-
-Host -> `https://api.icecondor.com/rest/activity/add?token=device_token`
-
-Recommended settings: Significant Changes Monitoring Mode, 200m trigger
 
