@@ -1,4 +1,4 @@
-### Generate an API token
+### Generate a device token
 From the 'Device' menu on icecondor.com, create a new device then use 'Generate API Key' to get a `device token`. Use the device token in the url below.
 
 ### Owntracks 
