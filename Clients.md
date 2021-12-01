@@ -1,7 +1,7 @@
 ### Generate a device token
 From the 'Device' menu on icecondor.com, create a new device then use 'Generate API Key' to get a `device token`. Use the device token in the url below.
 
-### Owntracks 
+### Owntracks (iOS or Android)
 
 Install from https://owntracks.org/
 
@@ -15,6 +15,15 @@ Host -> `https://api.icecondor.com/rest/activity/add?token=device_token`
 
 Recommended settings: Significant Changes Monitoring Mode, 200m trigger
 
+### Overland (iOS or Android)
+
+iOS https://apps.apple.com/us/app/overland-gps-tracker/id1292426766
+
+Android  https://play.google.com/store/apps/details?id=com.openhumans.app.overland    
+
+Settings -> Receiver Endpoint
+
+`https://api.icecondor.com/rest/activity/add?token=device_token`
 
 
 ### PhoneTrack [F-droid appstore only]
@@ -33,8 +42,4 @@ Target Address: `https://api.icecondor.com/rest/activity/add?lat=%LAT&lon=%LON&a
   * Keep GPS on: Checked (optional)
 
 
-### Overland iOS
-Settings -> Receiver Endpoint
-
-`https://api.icecondor.com/rest/activity/add?token=device_token`
 
